@@ -1,0 +1,9 @@
+---
+description: Enterprise Core Architecture
+globs: **/*
+---
+# Enterprise Core Principles
+- Single Source of Truth: All UI elements must derive from Design System.
+- Data Integrity: No direct DB access in UI/Controller layers.
+- Error Safety: Exhaustive try-catch with Failure mapping required.
+- Modularity: Feature-first architecture using GetX MVC.

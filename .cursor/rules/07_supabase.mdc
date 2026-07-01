@@ -1,0 +1,5 @@
+# Supabase Standards
+- Mandatory: All DB interactions via Repository layer.
+- Authentication: Use `AuthService` for session management.
+- Policies: RLS must be active.
+- Schema: Never invent columns. If schema definition is missing in `docs/database/`, ask user to provide it.

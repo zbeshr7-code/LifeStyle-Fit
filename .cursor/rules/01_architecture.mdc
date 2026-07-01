@@ -1,0 +1,5 @@
+# Architecture Rules
+- Pattern: Modular MVC.
+- Directory Structure: `lib/modules/[feature]/[bindings|controllers|repositories|services|views|widgets]`
+- Data Flow: View -> Controller -> Repository -> Service -> Supabase
+- Forbidden: Business logic inside Views.
